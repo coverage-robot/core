@@ -2,7 +2,7 @@
     "name": "coverage-robot/event",
     "description": "Shared event logic across the services",
     "type": "symfony-bundle",
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
         "php": "~8.5.0",
@@ -47,31 +47,31 @@
     "repositories": [
         {
             "type": "path",
-            "url": "../packages/clients"
+            "url": "../clients"
         },
         {
             "type": "path",
-            "url": "../packages/configuration"
+            "url": "../configuration"
         },
         {
             "type": "path",
-            "url": "../packages/contracts"
+            "url": "../contracts"
         },
         {
             "type": "path",
-            "url": "../packages/event"
+            "url": "../event"
         },
         {
             "type": "path",
-            "url": "../packages/local"
+            "url": "../local"
         },
         {
             "type": "path",
-            "url": "../packages/message"
+            "url": "../message"
         },
         {
             "type": "path",
-            "url": "../packages/telemetry"
+            "url": "../telemetry"
         }
     ],
     "config": {

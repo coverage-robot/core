@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cb6daed8513d41b9fcd2114e0980669f",
+    "content-hash": "144c17659d6d6e97840bb11715d3169e",
     "packages": [
         {
             "name": "async-aws/async-aws-bundle",
@@ -281,16 +281,16 @@
         },
         {
             "name": "async-aws/s3",
-            "version": "3.1.0",
+            "version": "3.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/async-aws/s3.git",
-                "reference": "68664f2db5d990b7e8863624791366d6e8925398"
+                "reference": "43b1f00d16f2c5c05b37337ccdc2aa1b1a24a18a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/async-aws/s3/zipball/68664f2db5d990b7e8863624791366d6e8925398",
-                "reference": "68664f2db5d990b7e8863624791366d6e8925398",
+                "url": "https://api.github.com/repos/async-aws/s3/zipball/43b1f00d16f2c5c05b37337ccdc2aa1b1a24a18a",
+                "reference": "43b1f00d16f2c5c05b37337ccdc2aa1b1a24a18a",
                 "shasum": ""
             },
             "require": {
@@ -309,7 +309,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "3.1-dev"
+                    "dev-master": "3.5-dev"
                 }
             },
             "autoload": {
@@ -330,7 +330,7 @@
                 "sdk"
             ],
             "support": {
-                "source": "https://github.com/async-aws/s3/tree/3.1.0"
+                "source": "https://github.com/async-aws/s3/tree/3.5.0"
             },
             "funding": [
                 {
@@ -342,7 +342,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-02-16T10:24:54+00:00"
+            "time": "2026-09-09T11:10:02+00:00"
         },
         {
             "name": "async-aws/scheduler",
@@ -740,27 +740,15 @@
         },
         {
             "name": "coverage-robot/clients",
-            "version": "v1.6.23",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:coverage-robot/clients.git",
-                "reference": "feffb78a60d56ad14b1ca068e290ca4a38642dee"
-            },
+            "version": "dev-chore/remove-repman",
             "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/coverage-robot/clients/zipball/feffb78a60d56ad14b1ca068e290ca4a38642dee",
-                "reference": "feffb78a60d56ad14b1ca068e290ca4a38642dee",
-                "shasum": "",
-                "mirrors": [
-                    {
-                        "url": "https://coverage-robot.repo.repman.io/dists/%package%/%version%/%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "type": "path",
+                "url": "../../packages/clients",
+                "reference": "00e4d796ad3c7f0d514948ec2a0efb1cc2e3bd1f"
             },
             "require": {
                 "async-aws/s3": "^3.0",
-                "coverage-robot/telemetry": "^1.6",
+                "coverage-robot/telemetry": "*",
                 "knplabs/github-api": "^3.13",
                 "lcobucci/jwt": "^5.2",
                 "nyholm/psr7": "^1.8",
@@ -772,7 +760,7 @@
                 "symfony/uid": "^7.1"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.0",
+                "phpunit/phpunit": "^13.0",
                 "rector/rector": "^2.0",
                 "squizlabs/php_codesniffer": "^4.0",
                 "vimeo/psalm": "^6.13 || 6.x-dev"
@@ -788,7 +776,6 @@
                     "Packages\\Clients\\Tests\\": "tests/"
                 }
             },
-            "notification-url": "https://coverage-robot.repo.repman.io/downloads",
             "scripts": {
                 "lint:style": [
                     "phpcs"
@@ -808,35 +795,22 @@
                 ]
             },
             "description": "Shared clients across the services",
-            "support": {
-                "source": "https://github.com/coverage-robot/clients/tree/v1.6.23"
-            },
-            "time": "2026-02-27T00:24:37+00:00"
+            "transport-options": {
+                "relative": true
+            }
         },
         {
             "name": "coverage-robot/configuration",
-            "version": "v1.6.23",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:coverage-robot/configuration.git",
-                "reference": "f23bb73b4fea3d184f45e34977669d8b1f3eb2f3"
-            },
+            "version": "dev-chore/remove-repman",
             "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/coverage-robot/configuration/zipball/f23bb73b4fea3d184f45e34977669d8b1f3eb2f3",
-                "reference": "f23bb73b4fea3d184f45e34977669d8b1f3eb2f3",
-                "shasum": "",
-                "mirrors": [
-                    {
-                        "url": "https://coverage-robot.repo.repman.io/dists/%package%/%version%/%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "type": "path",
+                "url": "../../packages/configuration",
+                "reference": "7bc134f74551a80463735cedc0563239e39f448f"
             },
             "require": {
                 "async-aws/async-aws-bundle": "^1.12",
                 "async-aws/dynamo-db": "^3.0",
-                "coverage-robot/contracts": "^1.6",
+                "coverage-robot/contracts": "*",
                 "php": "~8.5.0",
                 "psr/log": "^3.0",
                 "symfony/dependency-injection": "^7.0",
@@ -847,7 +821,7 @@
                 "symfony/yaml": "^7.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.0",
+                "phpunit/phpunit": "^13.0",
                 "rector/rector": "^2.0",
                 "squizlabs/php_codesniffer": "^4.0",
                 "vimeo/psalm": "^6.13 || 6.x-dev"
@@ -863,7 +837,6 @@
                     "Packages\\Configuration\\Tests\\": "tests/"
                 }
             },
-            "notification-url": "https://coverage-robot.repo.repman.io/downloads",
             "scripts": {
                 "lint:style": [
                     "phpcs"
@@ -883,30 +856,17 @@
                 ]
             },
             "description": "Tooling to access user-defined configuration settings",
-            "support": {
-                "source": "https://github.com/coverage-robot/configuration/tree/v1.6.23"
-            },
-            "time": "2026-02-27T00:10:25+00:00"
+            "transport-options": {
+                "relative": true
+            }
         },
         {
             "name": "coverage-robot/contracts",
-            "version": "v1.6.23",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:coverage-robot/contracts.git",
-                "reference": "d1cbdcc66cf9704375403419efec7a39a99c70bb"
-            },
+            "version": "dev-chore/remove-repman",
             "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/coverage-robot/contracts/zipball/d1cbdcc66cf9704375403419efec7a39a99c70bb",
-                "reference": "d1cbdcc66cf9704375403419efec7a39a99c70bb",
-                "shasum": "",
-                "mirrors": [
-                    {
-                        "url": "https://coverage-robot.repo.repman.io/dists/%package%/%version%/%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "type": "path",
+                "url": "../../packages/contracts",
+                "reference": "a0f82570c1d3ddcaf98748787101a4aa16b483f2"
             },
             "require": {
                 "php": "~8.5.0",
@@ -923,7 +883,6 @@
                     "Packages\\Contracts\\": "src/"
                 }
             },
-            "notification-url": "https://coverage-robot.repo.repman.io/downloads",
             "scripts": {
                 "lint:style": [
                     "phpcs"
@@ -939,38 +898,25 @@
                 ]
             },
             "description": "Decoupled contracts usable across the services",
-            "support": {
-                "source": "https://github.com/coverage-robot/contracts/tree/v1.6.23"
-            },
-            "time": "2026-02-27T00:10:24+00:00"
+            "transport-options": {
+                "relative": true
+            }
         },
         {
             "name": "coverage-robot/event",
-            "version": "v1.6.23",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:coverage-robot/event.git",
-                "reference": "5b8b85937a89d04bd1f849f01c8f63ad154c3cb0"
-            },
+            "version": "dev-chore/remove-repman",
             "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/coverage-robot/event/zipball/5b8b85937a89d04bd1f849f01c8f63ad154c3cb0",
-                "reference": "5b8b85937a89d04bd1f849f01c8f63ad154c3cb0",
-                "shasum": "",
-                "mirrors": [
-                    {
-                        "url": "https://coverage-robot.repo.repman.io/dists/%package%/%version%/%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "type": "path",
+                "url": "../../packages/event",
+                "reference": "22a7c18a2406c05edc649cf50e55e9345c5be6b9"
             },
             "require": {
                 "async-aws/async-aws-bundle": "^1.12",
                 "async-aws/event-bridge": "^1.5",
                 "async-aws/scheduler": "^1.1",
                 "bref/bref": "^3",
-                "coverage-robot/contracts": "^1.6",
-                "coverage-robot/telemetry": "^1.6",
+                "coverage-robot/contracts": "*",
+                "coverage-robot/telemetry": "*",
                 "php": "~8.5.0",
                 "psr/log": "^3.0",
                 "symfony/config": "^7.0",
@@ -979,7 +925,7 @@
                 "symfony/validator": "^7.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.0",
+                "phpunit/phpunit": "^13.0",
                 "rector/rector": "^2.0",
                 "squizlabs/php_codesniffer": "^4.0",
                 "vimeo/psalm": "^6.13 || 6.x-dev"
@@ -995,7 +941,6 @@
                     "Packages\\Event\\Tests\\": "tests/"
                 }
             },
-            "notification-url": "https://coverage-robot.repo.repman.io/downloads",
             "scripts": {
                 "lint:style": [
                     "phpcs"
@@ -1015,43 +960,30 @@
                 ]
             },
             "description": "Shared event logic across the services",
-            "support": {
-                "source": "https://github.com/coverage-robot/event/tree/v1.6.23"
-            },
-            "time": "2026-02-27T00:10:24+00:00"
+            "transport-options": {
+                "relative": true
+            }
         },
         {
             "name": "coverage-robot/message",
-            "version": "v1.6.23",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:coverage-robot/message.git",
-                "reference": "830422edeb25cbb3aa54758074118389a94945b7"
-            },
+            "version": "dev-chore/remove-repman",
             "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/coverage-robot/message/zipball/830422edeb25cbb3aa54758074118389a94945b7",
-                "reference": "830422edeb25cbb3aa54758074118389a94945b7",
-                "shasum": "",
-                "mirrors": [
-                    {
-                        "url": "https://coverage-robot.repo.repman.io/dists/%package%/%version%/%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "type": "path",
+                "url": "../../packages/message",
+                "reference": "93d2542db9f4dda602552619272ce437140e0689"
             },
             "require": {
                 "async-aws/async-aws-bundle": "^1.12",
                 "async-aws/sqs": "^2.0",
-                "coverage-robot/event": "^1.6",
-                "coverage-robot/telemetry": "^1.6",
+                "coverage-robot/event": "*",
+                "coverage-robot/telemetry": "*",
                 "php": "~8.5.0",
                 "symfony/dependency-injection": "^7.0",
                 "symfony/http-kernel": "^7.0",
                 "symfony/validator": "^7.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.0",
+                "phpunit/phpunit": "^13.0",
                 "rector/rector": "^2.0",
                 "squizlabs/php_codesniffer": "^4.0",
                 "vimeo/psalm": "^6.13 || 6.x-dev"
@@ -1067,7 +999,6 @@
                     "Packages\\Message\\Tests\\": "tests/"
                 }
             },
-            "notification-url": "https://coverage-robot.repo.repman.io/downloads",
             "scripts": {
                 "lint:style": [
                     "phpcs"
@@ -1087,33 +1018,20 @@
                 ]
             },
             "description": "Decoupled queue messages usable across the services",
-            "support": {
-                "source": "https://github.com/coverage-robot/message/tree/v1.6.23"
-            },
-            "time": "2026-02-27T00:10:21+00:00"
+            "transport-options": {
+                "relative": true
+            }
         },
         {
             "name": "coverage-robot/telemetry",
-            "version": "v1.6.23",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:coverage-robot/telemetry.git",
-                "reference": "5fe0af08c4568e2579a889ea6b53843afe160e97"
-            },
+            "version": "dev-chore/remove-repman",
             "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/coverage-robot/telemetry/zipball/5fe0af08c4568e2579a889ea6b53843afe160e97",
-                "reference": "5fe0af08c4568e2579a889ea6b53843afe160e97",
-                "shasum": "",
-                "mirrors": [
-                    {
-                        "url": "https://coverage-robot.repo.repman.io/dists/%package%/%version%/%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "type": "path",
+                "url": "../../packages/telemetry",
+                "reference": "e79c8ec0c505dc612d4951c560f24c516572f45b"
             },
             "require": {
-                "coverage-robot/contracts": "^1.6",
+                "coverage-robot/contracts": "*",
                 "monolog/monolog": "^3.5",
                 "php": "~8.5.0",
                 "psr/log": "^3.0",
@@ -1126,7 +1044,7 @@
             "require-dev": {
                 "bref/bref": "^3",
                 "estahn/phpunit-json-assertions": "^4.0",
-                "phpunit/phpunit": "^12.0",
+                "phpunit/phpunit": "^13.0",
                 "rector/rector": "^2.0",
                 "squizlabs/php_codesniffer": "^4.0",
                 "symfony/property-access": "^7.1",
@@ -1143,7 +1061,6 @@
                     "Packages\\Telemetry\\Tests\\": "tests/"
                 }
             },
-            "notification-url": "https://coverage-robot.repo.repman.io/downloads",
             "scripts": {
                 "lint:style": [
                     "phpcs"
@@ -1163,10 +1080,9 @@
                 ]
             },
             "description": "Shared telemetry tooling across the services",
-            "support": {
-                "source": "https://github.com/coverage-robot/telemetry/tree/v1.6.23"
-            },
-            "time": "2026-02-27T00:10:25+00:00"
+            "transport-options": {
+                "relative": true
+            }
         },
         {
             "name": "crwlr/query-string",
@@ -8187,26 +8103,14 @@
         },
         {
             "name": "coverage-robot/local",
-            "version": "v1.6.23",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:coverage-robot/local.git",
-                "reference": "b1be730bcf83fbedd4bcd6afd0bf451f0b01850d"
-            },
+            "version": "dev-chore/remove-repman",
             "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/coverage-robot/local/zipball/b1be730bcf83fbedd4bcd6afd0bf451f0b01850d",
-                "reference": "b1be730bcf83fbedd4bcd6afd0bf451f0b01850d",
-                "shasum": "",
-                "mirrors": [
-                    {
-                        "url": "https://coverage-robot.repo.repman.io/dists/%package%/%version%/%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "type": "path",
+                "url": "../../packages/local",
+                "reference": "aa7c623b59d3a6bbcd4cc893bc809184223b6834"
             },
             "require": {
-                "coverage-robot/event": "^1.6",
+                "coverage-robot/event": "*",
                 "php": "~8.5.0",
                 "psr/log": "^3.0",
                 "symfony/config": "^7.0",
@@ -8219,7 +8123,7 @@
             },
             "require-dev": {
                 "bref/bref": "^3",
-                "phpunit/phpunit": "^12.0",
+                "phpunit/phpunit": "^13.0",
                 "rector/rector": "^2.0",
                 "squizlabs/php_codesniffer": "^4.0",
                 "vimeo/psalm": "^6.13 || 6.x-dev"
@@ -8235,7 +8139,6 @@
                     "Packages\\Local\\Tests\\": "tests/"
                 }
             },
-            "notification-url": "https://coverage-robot.repo.repman.io/downloads",
             "scripts": {
                 "lint:style": [
                     "phpcs"
@@ -8255,10 +8158,9 @@
                 ]
             },
             "description": "Shared local tooling across the services",
-            "support": {
-                "source": "https://github.com/coverage-robot/local/tree/v1.6.23"
-            },
-            "time": "2026-02-27T00:10:06+00:00"
+            "transport-options": {
+                "relative": true
+            }
         },
         {
             "name": "danog/advanced-json-rpc",
@@ -9448,16 +9350,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "12.5.39",
+            "version": "12.5.48",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "4e8cbead3741cc57f16d142f4c5dc73c2747820a"
+                "reference": "6f479ab46541b693771345c3ffeebf9292dae37a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/4e8cbead3741cc57f16d142f4c5dc73c2747820a",
-                "reference": "4e8cbead3741cc57f16d142f4c5dc73c2747820a",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/6f479ab46541b693771345c3ffeebf9292dae37a",
+                "reference": "6f479ab46541b693771345c3ffeebf9292dae37a",
                 "shasum": ""
             },
             "require": {
@@ -9485,7 +9387,7 @@
                 "sebastian/object-enumerator": "^7.0.0",
                 "sebastian/recursion-context": "^7.0.1",
                 "sebastian/type": "^6.0.4",
-                "sebastian/version": "^6.0.1",
+                "sebastian/version": "^6.0.2",
                 "staabm/side-effects-detector": "^1.0.5"
             },
             "bin": [
@@ -9526,7 +9428,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.39"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.48"
             },
             "funding": [
                 {
@@ -9534,7 +9436,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-10-12T15:27:27+00:00"
+            "time": "2026-12-08T13:04:50+00:00"
         },
         {
             "name": "psalm/plugin-symfony",
@@ -9805,27 +9707,27 @@
         },
         {
             "name": "sebastian/comparator",
-            "version": "7.1.8",
+            "version": "7.1.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/comparator.git",
-                "reference": "7c65c1e79836812819705b473a90c12399542485"
+                "reference": "a5d42267255c15dd3a5367f4340d7fc6b240bdec"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/comparator/zipball/7c65c1e79836812819705b473a90c12399542485",
-                "reference": "7c65c1e79836812819705b473a90c12399542485",
+                "url": "https://api.github.com/repos/sebastianbergmann/comparator/zipball/a5d42267255c15dd3a5367f4340d7fc6b240bdec",
+                "reference": "a5d42267255c15dd3a5367f4340d7fc6b240bdec",
                 "shasum": ""
             },
             "require": {
                 "ext-dom": "*",
                 "ext-mbstring": "*",
                 "php": ">=8.3",
-                "sebastian/diff": "^7.0",
+                "sebastian/diff": "^7.0.1",
                 "sebastian/exporter": "^7.0.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.25"
+                "phpunit/phpunit": "^12.5.48"
             },
             "suggest": {
                 "ext-bcmath": "For comparing BcMath\\Number objects"
@@ -9873,7 +9775,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/comparator/issues",
                 "security": "https://github.com/sebastianbergmann/comparator/security/policy",
-                "source": "https://github.com/sebastianbergmann/comparator/tree/7.1.8"
+                "source": "https://github.com/sebastianbergmann/comparator/tree/7.1.9"
             },
             "funding": [
                 {
@@ -9887,13 +9789,9 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/comparator",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-05-21T04:45:25+00:00"
+            "time": "2026-12-14T09:35:54+00:00"
         },
         {
             "name": "sebastian/complexity",
@@ -10603,16 +10501,16 @@
         },
         {
             "name": "sebastian/version",
-            "version": "6.0.1",
+            "version": "6.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/version.git",
-                "reference": "9e935a16187e14f39b0e79910dabd614972cdb26"
+                "reference": "a8b6643a19ba6c8125a473623e45fb8cbb0e4159"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/version/zipball/9e935a16187e14f39b0e79910dabd614972cdb26",
-                "reference": "9e935a16187e14f39b0e79910dabd614972cdb26",
+                "url": "https://api.github.com/repos/sebastianbergmann/version/zipball/a8b6643a19ba6c8125a473623e45fb8cbb0e4159",
+                "reference": "a8b6643a19ba6c8125a473623e45fb8cbb0e4159",
                 "shasum": ""
             },
             "require": {
@@ -10645,7 +10543,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/version/issues",
                 "security": "https://github.com/sebastianbergmann/version/security/policy",
-                "source": "https://github.com/sebastianbergmann/version/tree/6.0.1"
+                "source": "https://github.com/sebastianbergmann/version/tree/6.0.2"
             },
             "funding": [
                 {
@@ -10665,7 +10563,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-04T05:50:08+00:00"
+            "time": "2026-11-09T06:30:55+00:00"
         },
         {
             "name": "spatie/array-to-xml",
@@ -11109,7 +11007,7 @@
         }
     ],
     "aliases": [],
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
     "stability-flags": {
         "vimeo/psalm": 20
     },
