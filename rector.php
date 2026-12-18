@@ -2,6 +2,7 @@
 
 use Rector\Config\RectorConfig;
 use Rector\Php83\Rector\ClassMethod\AddOverrideAttributeToOverriddenMethodsRector;
+use Rector\Php85\Rector\Property\AddOverrideAttributeToOverriddenPropertiesRector;
 
 return RectorConfig::configure()
     ->withPreparedSets(
@@ -36,9 +37,9 @@ return RectorConfig::configure()
     ->withPhpSets()
     ->withAttributesSets()
     ->withTreatClassesAsFinal()
-    ->withRules([
-        /**
-         * Make sure all overridden methods have the `#[Override]` attribute.
-         */
-        AddOverrideAttributeToOverriddenMethodsRector::class,
+    /**
+     * Make sure all overridden methods have the `#[Override]` attribute.
+     */
+    ->withConfiguredRule(AddOverrideAttributeToOverriddenMethodsRector::class, [
+        'allow_override_empty_method' => true
     ]);
