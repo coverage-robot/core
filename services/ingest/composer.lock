@@ -743,7 +743,7 @@
                 "async-aws/async-aws-bundle": "^1.12",
                 "async-aws/dynamo-db": "^3.0",
                 "coverage-robot/contracts": "*",
-                "php": "~8.5.0",
+                "php": "~8.5.0 || ~8.6.0",
                 "psr/log": "^3.0",
                 "symfony/dependency-injection": "^7.0",
                 "symfony/http-kernel": "^7.0",
@@ -801,7 +801,7 @@
                 "reference": "a0f82570c1d3ddcaf98748787101a4aa16b483f2"
             },
             "require": {
-                "php": "~8.5.0",
+                "php": "~8.5.0 || ~8.6.0",
                 "symfony/validator": "^7.0"
             },
             "require-dev": {
@@ -849,7 +849,7 @@
                 "bref/bref": "^3",
                 "coverage-robot/contracts": "*",
                 "coverage-robot/telemetry": "*",
-                "php": "~8.5.0",
+                "php": "~8.5.0 || ~8.6.0",
                 "psr/log": "^3.0",
                 "symfony/config": "^7.0",
                 "symfony/dependency-injection": "^7.0",
@@ -907,7 +907,7 @@
             "require": {
                 "coverage-robot/contracts": "*",
                 "monolog/monolog": "^3.5",
-                "php": "~8.5.0",
+                "php": "~8.5.0 || ~8.6.0",
                 "psr/log": "^3.0",
                 "symfony/clock": "^7.0",
                 "symfony/config": "^7.0",
@@ -11369,7 +11369,7 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "~8.5.0",
+        "php": "~8.5.0 || ~8.6.0",
         "ext-ctype": "*",
         "ext-iconv": "*",
         "ext-libxml": "*",
