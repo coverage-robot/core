@@ -24,6 +24,7 @@ use Symfony\Component\Validator\Validator\ValidatorInterface;
  * @internal
  *
  * @see TagBehaviourService
+ * @see \Packages\Configuration\Tests\Setting\IndividualTagBehavioursSettingTest
  */
 final readonly class IndividualTagBehavioursSetting implements SettingInterface
 {

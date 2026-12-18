@@ -20,6 +20,9 @@ use Symfony\Component\Serializer\SerializerInterface;
 use Symfony\Component\Validator\Constraints as Assert;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
 
+/**
+ * @see \Packages\Configuration\Tests\Setting\PathReplacementsSettingTest
+ */
 final readonly class PathReplacementsSetting implements SettingInterface
 {
     private const array DEFAULT_VALUE = [];

@@ -3,7 +3,7 @@
     "description": "The ingest coverage service.",
     "type": "project",
     "license": "proprietary",
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
         "php": "~8.5.0",
@@ -15,10 +15,10 @@
         "async-aws/simple-s3": "^3.0",
         "bref/bref": "^3",
         "bref/symfony-bridge": "^2",
-        "coverage-robot/configuration": "^1.6",
-        "coverage-robot/contracts": "^1.6",
-        "coverage-robot/event": "^1.6",
-        "coverage-robot/telemetry": "^1.6",
+        "coverage-robot/configuration": "*",
+        "coverage-robot/contracts": "*",
+        "coverage-robot/event": "*",
+        "coverage-robot/telemetry": "*",
         "google/cloud-bigquery": "^1.24",
         "google/cloud-storage": "^1.33",
         "phpdocumentor/reflection-docblock": "^5.3",
@@ -98,8 +98,32 @@
     },
     "repositories": [
         {
-            "type": "composer",
-            "url": "https://coverage-robot.repo.repman.io"
+            "type": "path",
+            "url": "../../packages/clients"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/configuration"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/contracts"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/event"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/local"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/message"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/telemetry"
         }
     ]
 }

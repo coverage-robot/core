@@ -86,8 +86,6 @@ jobs:
 
             - name: Install Composer dependencies
               run: composer install --prefer-dist --no-progress
-              env:
-                  COMPOSER_AUTH: '{"http-basic": {"coverage-robot.repo.repman.io": {"username": "token", "password": "${{ secrets.REPMAN_TOKEN }}"}}}'
 
               # For Psalm's symfony plugin, which requires the test containers
             - name: Warm testing environment cache
@@ -155,14 +153,10 @@ jobs:
               run: composer lint:rector
 
             - name: Run Psalm
-              # TODO: Remove PSALM_ALLOW_XDEBUG=1 issue with JIT and the Override
-              # attribute is fixed. See: https://github.com/vimeo/psalm/issues/11723
-              run: PSALM_ALLOW_XDEBUG=1 composer lint:static-analysis
+              run: composer lint:static-analysis
 
             - name: Run Psalm Security Analysis
-              # TODO: Remove PSALM_ALLOW_XDEBUG=1 issue with JIT and the Override
-              # attribute is fixed. See: https://github.com/vimeo/psalm/issues/11723
-              run: PSALM_ALLOW_XDEBUG=1 composer lint:security
+              run: composer lint:security
 
             - name: Run Twig Lint
               run: composer lint:coverage_templates
@@ -317,8 +311,6 @@ jobs:
               # are copied directly into the vendor folder, rather than symlinked - as Terraform doesn't like that during archiving)
             - name: Install Composer dependencies
               run: composer install --prefer-dist --optimize-autoloader --classmap-authoritative --no-dev --no-scripts
-              env:
-                  COMPOSER_AUTH: '{"http-basic": {"coverage-robot.repo.repman.io": {"username": "token", "password": "${{ secrets.REPMAN_TOKEN }}"}}}'
 
             - name: Clear platform cache
               run: php bin/console cache:clear --no-debug --no-warmup --env=${{ env.workspace }}

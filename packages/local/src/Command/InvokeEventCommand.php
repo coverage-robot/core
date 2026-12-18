@@ -27,6 +27,8 @@ use Symfony\Component\Serializer\SerializerInterface;
 /**
  * A command designed to be used inside services which can manually invoke
  * an event handler with a custom event.
+ *
+ * @see \Packages\Local\Tests\Command\InvokeEventCommandTest
  */
 final class InvokeEventCommand extends Command
 {

@@ -28,6 +28,9 @@ use Psr\Log\LoggerInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Serializer\SerializerInterface;
 
+/**
+ * @see \Packages\Event\Tests\Client\EventBusClientTest
+ */
 final readonly class EventBusClient implements EventBusClientInterface
 {
     /**
@@ -57,11 +60,11 @@ final readonly class EventBusClient implements EventBusClientInterface
         'arn:aws:iam::%event_bus.account_id%:role/%event_bus.scheduler_role%';
 
     public function __construct(
-        #[Autowire(value: '%event_bus.name%')]
+        #[Autowire(param: 'event_bus.name')]
         private string $eventBusName,
-        #[Autowire(value: '%event_bus.event_bus_arn%')]
+        #[Autowire(param: 'event_bus.event_bus_arn')]
         private string $eventBusArn,
-        #[Autowire(value: '%event_bus.scheduler_role_arn%')]
+        #[Autowire(param: 'event_bus.scheduler_role_arn')]
         private string $schedulerRoleArn,
         private EventBridgeClient $eventBridgeClient,
         private SchedulerClient $schedulerClient,

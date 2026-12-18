@@ -14,6 +14,9 @@ use Symfony\Component\Serializer\Exception\ExceptionInterface;
 use Symfony\Component\Serializer\Normalizer\DenormalizerInterface;
 use Symfony\Component\Serializer\SerializerInterface;
 
+/**
+ * @see \Packages\Local\Tests\Service\CustomPayloadEventBuilderTest
+ */
 final readonly class CustomPayloadEventBuilder implements EventBuilderInterface
 {
     public function __construct(

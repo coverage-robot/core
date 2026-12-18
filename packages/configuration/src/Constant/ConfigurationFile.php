@@ -4,6 +4,9 @@ declare(strict_types=1);
 
 namespace Packages\Configuration\Constant;
 
+/**
+ * @see \Packages\Configuration\Tests\Constant\ConfigurationFileTest
+ */
 final class ConfigurationFile
 {
     /**

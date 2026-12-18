@@ -2,7 +2,7 @@
     "name": "coverage-robot/contracts",
     "description": "Decoupled contracts usable across the services",
     "type": "symfony-bundle",
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
         "php": "~8.5.0",
@@ -20,7 +20,34 @@
         "lint:security": "psalm --taint-analysis"
     },
     "repositories": [
-        {"type": "composer", "url": "https://coverage-robot.repo.repman.io"}
+        {
+            "type": "path",
+            "url": "../clients"
+        },
+        {
+            "type": "path",
+            "url": "../configuration"
+        },
+        {
+            "type": "path",
+            "url": "../contracts"
+        },
+        {
+            "type": "path",
+            "url": "../event"
+        },
+        {
+            "type": "path",
+            "url": "../local"
+        },
+        {
+            "type": "path",
+            "url": "../message"
+        },
+        {
+            "type": "path",
+            "url": "../telemetry"
+        }
     ],
     "require-dev": {
         "rector/rector": "^2.0",

@@ -8,6 +8,9 @@ use Packages\Contracts\PublishableMessage\PublishableMessageInterface;
 use Packages\Message\Exception\InvalidMessageException;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
 
+/**
+ * @see \Packages\Message\Tests\Service\MessageValidationServiceTest
+ */
 final readonly class MessageValidationService
 {
     public function __construct(

@@ -2,7 +2,7 @@
     "name": "coverage-robot/clients",
     "description": "Shared clients across the services",
     "type": "library",
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
         "php": "~8.5.0",
@@ -13,7 +13,7 @@
         "symfony/http-kernel": "^7.0",
         "symfony/config": "^7.0",
         "symfony/dependency-injection": "^7.0",
-        "coverage-robot/telemetry": "^1.6",
+        "coverage-robot/telemetry": "*",
         "symfony/uid": "^7.1",
         "async-aws/s3": "^3.0"
     },
@@ -50,8 +50,32 @@
     },
     "repositories": [
         {
-            "type": "composer",
-            "url": "https://coverage-robot.repo.repman.io"
+            "type": "path",
+            "url": "../clients"
+        },
+        {
+            "type": "path",
+            "url": "../configuration"
+        },
+        {
+            "type": "path",
+            "url": "../contracts"
+        },
+        {
+            "type": "path",
+            "url": "../event"
+        },
+        {
+            "type": "path",
+            "url": "../local"
+        },
+        {
+            "type": "path",
+            "url": "../message"
+        },
+        {
+            "type": "path",
+            "url": "../telemetry"
         }
     ]
 }

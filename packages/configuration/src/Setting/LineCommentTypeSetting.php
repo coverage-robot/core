@@ -14,6 +14,9 @@ use Packages\Configuration\Exception\SettingRetrievalFailedException;
 use Packages\Configuration\Model\LineCommentType;
 use Packages\Contracts\Provider\Provider;
 
+/**
+ * @see \Packages\Configuration\Tests\Setting\LineCommentTypeSettingTest
+ */
 final readonly class LineCommentTypeSetting implements SettingInterface
 {
     private const LineCommentType DEFAULT_VALUE = LineCommentType::REVIEW_COMMENT;

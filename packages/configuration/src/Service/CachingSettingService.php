@@ -10,6 +10,9 @@ use Packages\Configuration\Exception\InvalidSettingValueException;
 use Packages\Contracts\Provider\Provider;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
+/**
+ * @see \Packages\Configuration\Tests\Service\CachingSettingServiceTest
+ */
 final class CachingSettingService implements SettingServiceInterface
 {
     /**
@@ -38,14 +41,12 @@ final class CachingSettingService implements SettingServiceInterface
     ): mixed {
         $cacheKey = $this->getCacheKey($key, $provider, $owner, $repository);
 
-        if (!isset($this->cache[$cacheKey])) {
-            $this->cache[$cacheKey] = $this->settingService->get(
-                $provider,
-                $owner,
-                $repository,
-                $key
-            );
-        }
+        $this->cache[$cacheKey] ??= $this->settingService->get(
+            $provider,
+            $owner,
+            $repository,
+            $key
+        );
 
         return $this->cache[$cacheKey];
     }

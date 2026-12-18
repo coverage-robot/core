@@ -30,13 +30,13 @@ final readonly class NewProjectCommand
      */
     public function __invoke(
         SymfonyStyle $io,
-        #[Argument(name: 'email', description: 'The contact email for the project')]
+        #[Argument(description: 'The contact email for the project', name: 'email')]
         string $email,
-        #[Argument(name: 'repository', description: 'The repository the token belongs to')]
+        #[Argument(description: 'The repository the token belongs to', name: 'repository')]
         string $repository,
-        #[Argument(name: 'owner', description: 'The owner of the repository the token belongs to')]
+        #[Argument(description: 'The owner of the repository the token belongs to', name: 'owner')]
         string $owner,
-        #[Argument(name: 'provider', description: 'The VCS provider the repository belongs to')]
+        #[Argument(description: 'The VCS provider the repository belongs to', name: 'provider')]
         string $provider,
     ): int {
         $uploadToken = $this->authTokenService->createNewUploadToken();

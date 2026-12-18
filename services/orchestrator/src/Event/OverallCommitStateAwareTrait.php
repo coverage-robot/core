@@ -99,13 +99,9 @@ trait OverallCommitStateAwareTrait
                     return false;
                 }
 
-                if ($this->isAlreadyFinalised($currentState, $collections)) {
-                    // All of the ingestion events have already been covered by a different
-                    // finalised event, so we can stop polling
-                    return false;
-                }
-
-                return true;
+                // All of the ingestion events have already been covered by a different
+                // finalised event, so we can stop polling
+                return !$this->isAlreadyFinalised($currentState, $collections);
             });
 
         return $result;

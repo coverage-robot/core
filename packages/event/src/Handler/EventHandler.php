@@ -19,6 +19,9 @@ use Symfony\Component\Serializer\Exception\ExceptionInterface;
 use Symfony\Component\Serializer\Normalizer\DenormalizerInterface;
 use Symfony\Component\Serializer\SerializerInterface;
 
+/**
+ * @see \Packages\Event\Tests\Handler\EventHandlerTest
+ */
 final class EventHandler extends EventBridgeHandler
 {
     public function __construct(

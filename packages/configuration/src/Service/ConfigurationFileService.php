@@ -10,6 +10,9 @@ use Packages\Contracts\Provider\Provider;
 use Symfony\Component\Yaml\Yaml;
 use WeakMap;
 
+/**
+ * @see \Packages\Configuration\Tests\Service\ConfigurationFileServiceTest
+ */
 final readonly class ConfigurationFileService
 {
     public function __construct(

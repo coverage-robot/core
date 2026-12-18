@@ -15,6 +15,8 @@ use Packages\Clients\Exception\ClientException;
 
 /**
  * @api
+ *
+ * @see \Packages\Clients\Tests\Generator\JwtGeneratorTest
  */
 class JwtGenerator
 {

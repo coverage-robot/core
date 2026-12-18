@@ -25,7 +25,7 @@ final readonly class GoCoverParseStrategy implements ParseStrategyInterface
      * Each line is formatted as `name.go:line.column,line.column numberOfStatements count`.
      */
     // phpcs:ignore
-    private const string LINE_STRUCTURE = '/^(?<file>.*?\.go):(?<startLine>[0-9]+).(?<startColumn>[0-9]+),(?<endLine>[0-9]+).(?<endColumn>[0-9]+)\s(?<statements>[0-9]+)\s(?<count>[0-9]+)$/';
+    private const string LINE_STRUCTURE = '/^(?<file>.*?\.go):(?<startLine>\d+).(?<startColumn>\d+),(?<endLine>\d+).(?<endColumn>\d+)\s(?<statements>\d+)\s(?<count>\d+)$/';
 
     /**
      * If arguments such as mode are provided, we can skip the line.
@@ -99,6 +99,7 @@ final readonly class GoCoverParseStrategy implements ParseStrategyInterface
                     $repository,
                     $exception
                 ),
+                (int)$exception->getCode(),
                 previous: $exception
             );
         }
@@ -129,15 +130,12 @@ final readonly class GoCoverParseStrategy implements ParseStrategyInterface
                 );
             }
         } catch (LogicException $logicException) {
-            throw new ParseException(
-                sprintf(
-                    'Unable to parse coverage of line in Go Cover file for %s %s %s.',
-                    $provider->value,
-                    $owner,
-                    $repository,
-                ),
-                previous: $logicException
-            );
+            throw new ParseException(sprintf(
+                'Unable to parse coverage of line in Go Cover file for %s %s %s.',
+                $provider->value,
+                $owner,
+                $repository,
+            ), $logicException->getCode(), previous: $logicException);
         }
 
         return $coverage;

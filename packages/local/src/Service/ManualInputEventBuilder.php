@@ -32,6 +32,9 @@ use Symfony\Component\TypeInfo\Type\EnumType;
 use Symfony\Component\TypeInfo\Type\ObjectType;
 use Symfony\Component\TypeInfo\TypeIdentifier;
 
+/**
+ * @see \Packages\Local\Tests\Service\ManualInputEventBuilderTest
+ */
 final readonly class ManualInputEventBuilder implements EventBuilderInterface
 {
     public function __construct(
@@ -81,7 +84,7 @@ final readonly class ManualInputEventBuilder implements EventBuilderInterface
 
         $eventClass = $discriminatorMap->getClassForType($event->value);
 
-        if ($eventClass === null || $eventClass === '' || $eventClass === '0') {
+        if (in_array($eventClass, [null, '', '0'], true)) {
             throw new LogicException(
                 sprintf(
                     'Cannot build event manually for %s as it is not listed as a model on the Event interface.',

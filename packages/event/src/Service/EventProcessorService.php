@@ -12,6 +12,9 @@ use Psr\Log\LoggerInterface;
 use RuntimeException;
 use Symfony\Component\DependencyInjection\Attribute\AutowireIterator;
 
+/**
+ * @see \Packages\Event\Tests\Service\EventProcessorServiceTest
+ */
 final readonly class EventProcessorService implements EventProcessorServiceInterface
 {
     /**

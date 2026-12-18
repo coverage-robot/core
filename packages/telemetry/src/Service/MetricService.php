@@ -21,6 +21,9 @@ use Symfony\Component\Serializer\Exception\ExceptionInterface;
 use Symfony\Component\Serializer\Normalizer\NormalizerInterface;
 use Symfony\Component\Serializer\SerializerInterface;
 
+/**
+ * @see \Packages\Telemetry\Tests\Service\MetricServiceTest
+ */
 final readonly class MetricService implements MetricServiceInterface
 {
     private const string NAMESPACE = 'Metrics';

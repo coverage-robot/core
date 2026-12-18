@@ -14,16 +14,16 @@ final class MessageBundle extends AbstractBundle
     #[Override]
     public function loadExtension(
         array $config,
-        ContainerConfigurator $container,
-        ContainerBuilder $builder
+        ContainerConfigurator $configurator,
+        ContainerBuilder $container
     ): void {
-        $container->import(__DIR__ . '/../config/services.yaml');
+        $configurator->import(__DIR__ . '/../config/services.yaml');
     }
 
     #[Override]
-    public function prependExtension(ContainerConfigurator $container, ContainerBuilder $builder): void
+    public function prependExtension(ContainerConfigurator $configurator, ContainerBuilder $container): void
     {
         // Register configuration for the Sqs client
-        $container->import('../config/packages/async_aws.yaml');
+        $configurator->import('../config/packages/async_aws.yaml');
     }
 }

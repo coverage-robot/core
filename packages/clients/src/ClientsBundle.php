@@ -15,10 +15,10 @@ final class ClientsBundle extends AbstractBundle
     #[Override]
     public function loadExtension(
         array $config,
-        ContainerConfigurator $container,
-        ContainerBuilder $builder
+        ContainerConfigurator $configurator,
+        ContainerBuilder $container
     ): void {
-        $container->import(__DIR__ . '/../config/services.yaml');
+        $configurator->import(__DIR__ . '/../config/services.yaml');
     }
 
     #[Override]

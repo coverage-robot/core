@@ -814,13 +814,10 @@ abstract class AbstractCoverageAnalyserService implements CoverageAnalyserServic
         try {
             return $this->commitHistoryService->getPrecedingCommits($waypoint, $page);
         } catch (CommitHistoryException $commitHistoryException) {
-            throw new AnalysisException(
-                sprintf(
-                    'Failed to retrieve commit history for %s',
-                    (string)$waypoint
-                ),
-                previous: $commitHistoryException
-            );
+            throw new AnalysisException(sprintf(
+                'Failed to retrieve commit history for %s',
+                (string)$waypoint
+            ), $commitHistoryException->getCode(), previous: $commitHistoryException);
         }
     }
 }

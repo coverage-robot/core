@@ -2,12 +2,12 @@
     "name": "coverage-robot/telemetry",
     "description": "Shared telemetry tooling across the services",
     "type": "symfony-bundle",
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
         "php": "~8.5.0",
         "psr/log": "^3.0",
-        "coverage-robot/contracts": "^1.6",
+        "coverage-robot/contracts": "*",
         "symfony/serializer": "^7.0",
         "symfony/http-kernel": "^7.0",
         "symfony/dependency-injection": "^7.0",
@@ -46,8 +46,32 @@
     },
     "repositories": [
         {
-            "type": "composer",
-            "url": "https://coverage-robot.repo.repman.io"
+            "type": "path",
+            "url": "../clients"
+        },
+        {
+            "type": "path",
+            "url": "../configuration"
+        },
+        {
+            "type": "path",
+            "url": "../contracts"
+        },
+        {
+            "type": "path",
+            "url": "../event"
+        },
+        {
+            "type": "path",
+            "url": "../local"
+        },
+        {
+            "type": "path",
+            "url": "../message"
+        },
+        {
+            "type": "path",
+            "url": "../telemetry"
         }
     ]
 }
