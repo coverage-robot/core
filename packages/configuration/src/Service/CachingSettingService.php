@@ -134,7 +134,8 @@ final class CachingSettingService implements SettingServiceInterface
         string $owner,
         string $repository
     ): string {
-        return md5(
+        return hash(
+            'sha256',
             implode(
                 '',
                 [

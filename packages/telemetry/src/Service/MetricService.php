@@ -26,7 +26,7 @@ use Symfony\Component\Serializer\SerializerInterface;
  */
 final readonly class MetricService implements MetricServiceInterface
 {
-    private const string NAMESPACE = 'Metrics';
+    private const string NS = 'Metrics';
 
     public function __construct(
         private LoggerInterface $metricsLogger,
@@ -55,7 +55,7 @@ final readonly class MetricService implements MetricServiceInterface
         try {
             $embeddedMetric = $this->serializer->serialize(
                 $this->getAsEmbeddedMetric(
-                    self::NAMESPACE,
+                    self::NS,
                     $metric,
                     $value,
                     (int)$this->clock->now()
@@ -164,7 +164,7 @@ final readonly class MetricService implements MetricServiceInterface
                     EnvironmentVariable::AWS_LAMBDA_FUNCTION_NAME
                 ),
             ],
-            ...$customProperties
+            $customProperties
         );
     }
 }

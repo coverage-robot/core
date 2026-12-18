@@ -231,9 +231,9 @@ final readonly class GithubReviewPublisherService implements PublisherServiceInt
          *                          }
          *                      }>
          *                  }
-         *              }
+         *              } | null
          *          }
-         *     }
+         *     } | null
          * } $response
          */
         $response = $this->client->graphql()

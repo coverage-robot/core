@@ -521,7 +521,7 @@ abstract class AbstractCoverageAnalyserService implements CoverageAnalyserServic
     public function getDiffCoveragePercentage(ReportWaypoint $waypoint): float|null
     {
         $diff = $this->getDiff($waypoint);
-        if ($diff == []) {
+        if ($diff === []) {
             // Theres no point in checking diff coverage if theirs no diff
             return null;
         }
@@ -594,7 +594,7 @@ abstract class AbstractCoverageAnalyserService implements CoverageAnalyserServic
     ): QueryResultIterator {
         $diff = $this->getDiff($waypoint);
 
-        if ($diff == []) {
+        if ($diff === []) {
             // Theres no point in checking diff coverage if theirs no diff
             /** @var QueryResultIterator<FileCoverageQueryResult> */
             return new QueryResultIterator(
@@ -656,7 +656,7 @@ abstract class AbstractCoverageAnalyserService implements CoverageAnalyserServic
     public function getDiffUncoveredLines(ReportWaypoint $waypoint): int
     {
         $diff = $this->getDiff($waypoint);
-        if ($diff == []) {
+        if ($diff === []) {
             // Theres no point in checking diff coverage if theirs no diff
             return 0;
         }
@@ -717,7 +717,7 @@ abstract class AbstractCoverageAnalyserService implements CoverageAnalyserServic
     public function getDiffLineCoverage(ReportWaypoint $waypoint): QueryResultIterator
     {
         $diff = $this->getDiff($waypoint);
-        if ($diff == []) {
+        if ($diff === []) {
             // Theres no point in checking diff coverage if theirs no diff
             /** @var QueryResultIterator<LineCoverageQueryResult> */
             return new QueryResultIterator(

@@ -271,7 +271,7 @@ final readonly class EventStoreService implements EventStoreServiceInterface
             throw new LogicException(
                 sprintf(
                     'Event time for item must be a numeric string, which is a valid and date time. "%s" given.',
-                    $item['eventTime']?->getN() ?? '(null)'
+                    $item['eventTime']->getN() ?? '(null)'
                 )
             );
         }

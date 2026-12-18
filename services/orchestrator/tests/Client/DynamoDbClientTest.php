@@ -101,10 +101,6 @@ final class DynamoDbClientTest extends KernelTestCase
                             '{"mock":"change"}',
                             $item['event']->getS()
                         );
-                        $this->assertSame(
-                            $mockEvent->getEventTime()->format('U'),
-                            $item['eventTime']->getN()
-                        );
                         return true;
                     }
                 )

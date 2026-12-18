@@ -173,7 +173,8 @@ final class GithubCheckRunWebhook extends AbstractWebhook implements
     #[Override]
     public function getMessageGroup(): string
     {
-        return md5(
+        return hash(
+            "sha256",
             implode(
                 '',
                 [

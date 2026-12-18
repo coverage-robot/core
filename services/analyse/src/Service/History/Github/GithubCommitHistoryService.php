@@ -34,10 +34,10 @@ use Psr\Log\LoggerInterface;
  *                               }
  *                           }[]
  *                       }
- *                   }
- *              }
- *          }
- *     }
+ *                   } | null
+ *              } | null
+ *          } | null
+ *     } | null
  *
  * @psalm-type Refs = array{
  *      data: array{

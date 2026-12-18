@@ -122,12 +122,11 @@ final readonly class QueryService implements QueryServiceInterface
     private function getQuery(string $class): QueryInterface
     {
         foreach ($this->queries as $query) {
-            if (
-                $query instanceof $class &&
-                is_subclass_of($query, QueryInterface::class)
-            ) {
-                return $query;
+            if (!$query instanceof $class) {
+                continue;
             }
+
+            return $query;
         }
 
         throw new QueryException(sprintf('No query found with class name of %s.', $class));

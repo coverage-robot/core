@@ -75,7 +75,8 @@ final readonly class QueryBuilderService implements QueryBuilderServiceInterface
             );
         }
 
-        return md5(
+        return hash(
+            'sha256',
             implode(
                 '',
                 [
