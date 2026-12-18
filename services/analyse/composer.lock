@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "74183bd95c9907dda1dcdfd570d2ede4",
+    "content-hash": "8267797b6f4e3a996df5d51fdfc53034",
     "packages": [
         {
             "name": "async-aws/async-aws-bundle",
@@ -804,7 +804,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/clients",
-                "reference": "1f957bb4e773b572032b6eb96f4a66245478335c"
+                "reference": "9b2067360841054cef80664c47a99b66896c502e"
             },
             "require": {
                 "async-aws/s3": "^3.0",
@@ -865,7 +865,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/configuration",
-                "reference": "7d2f2a5c713ed7cff4b2522829d499c14efc0d3a"
+                "reference": "8ffb95f0edec5803c02ac7a72085b2a4a2687ff0"
             },
             "require": {
                 "async-aws/async-aws-bundle": "^1.12",
@@ -926,7 +926,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/contracts",
-                "reference": "be47ebfb0e722b734c1c2a0b921980855d8f84a6"
+                "reference": "5742bdda566d52893ca87dbf63fb2a696f3b7d36"
             },
             "require": {
                 "php": "~8.5.0 || ~8.6.0",
@@ -964,11 +964,11 @@
         },
         {
             "name": "coverage-robot/event",
-            "version": "dev-chore/php-8.6",
+            "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../../packages/event",
-                "reference": "b420738722778d9039125ef71a597c11027fc985"
+                "reference": "429a157fdab4c7063ccacb2c2b916f191af687bc"
             },
             "require": {
                 "async-aws/async-aws-bundle": "^1.12",
@@ -1030,7 +1030,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/message",
-                "reference": "afee7a33e1cbb3558a4123023c7827a4eeaf9bd7"
+                "reference": "a7d32fdcf255af2afd7e43a93a8c0bd49562a064"
             },
             "require": {
                 "async-aws/async-aws-bundle": "^1.12",
@@ -1088,7 +1088,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/telemetry",
-                "reference": "1b90699d58173e3825fc7b9d0a17fce81a0a7bd8"
+                "reference": "caf472d2a80f2e7359760c083990f5d433e6680d"
             },
             "require": {
                 "coverage-robot/contracts": "*",
@@ -9204,7 +9204,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/local",
-                "reference": "96b0214606f5a697f84a456fa3320a721cc18276"
+                "reference": "bb4c77e1d18dacaa820e2beac5b59e53d2690dcc"
             },
             "require": {
                 "coverage-robot/event": "*",

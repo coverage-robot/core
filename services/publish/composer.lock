@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8fac3c1ddbd3c8b183f3d3c289520883",
+    "content-hash": "f11135c3edb6c475e4a75c09ca4210a3",
     "packages": [
         {
             "name": "async-aws/async-aws-bundle",
@@ -744,7 +744,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/clients",
-                "reference": "1f957bb4e773b572032b6eb96f4a66245478335c"
+                "reference": "9b2067360841054cef80664c47a99b66896c502e"
             },
             "require": {
                 "async-aws/s3": "^3.0",
@@ -752,7 +752,7 @@
                 "knplabs/github-api": "^3.13",
                 "lcobucci/jwt": "^5.2",
                 "nyholm/psr7": "^1.8",
-                "php": "~8.6.0",
+                "php": "~8.5.0 || ~8.6.0",
                 "symfony/config": "^7.0",
                 "symfony/dependency-injection": "^7.0",
                 "symfony/http-client": "^7.0",
@@ -805,13 +805,13 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/configuration",
-                "reference": "7d2f2a5c713ed7cff4b2522829d499c14efc0d3a"
+                "reference": "8ffb95f0edec5803c02ac7a72085b2a4a2687ff0"
             },
             "require": {
                 "async-aws/async-aws-bundle": "^1.12",
                 "async-aws/dynamo-db": "^3.0",
                 "coverage-robot/contracts": "*",
-                "php": "~8.6.0",
+                "php": "~8.5.0 || ~8.6.0",
                 "psr/log": "^3.0",
                 "symfony/dependency-injection": "^7.0",
                 "symfony/http-kernel": "^7.0",
@@ -866,10 +866,10 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/contracts",
-                "reference": "be47ebfb0e722b734c1c2a0b921980855d8f84a6"
+                "reference": "5742bdda566d52893ca87dbf63fb2a696f3b7d36"
             },
             "require": {
-                "php": "~8.6.0",
+                "php": "~8.5.0 || ~8.6.0",
                 "symfony/validator": "^7.0"
             },
             "require-dev": {
@@ -908,7 +908,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/event",
-                "reference": "b420738722778d9039125ef71a597c11027fc985"
+                "reference": "429a157fdab4c7063ccacb2c2b916f191af687bc"
             },
             "require": {
                 "async-aws/async-aws-bundle": "^1.12",
@@ -917,7 +917,7 @@
                 "bref/bref": "^3",
                 "coverage-robot/contracts": "*",
                 "coverage-robot/telemetry": "*",
-                "php": "~8.6.0",
+                "php": "~8.5.0 || ~8.6.0",
                 "psr/log": "^3.0",
                 "symfony/config": "^7.0",
                 "symfony/dependency-injection": "^7.0",
@@ -970,14 +970,14 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/message",
-                "reference": "afee7a33e1cbb3558a4123023c7827a4eeaf9bd7"
+                "reference": "a7d32fdcf255af2afd7e43a93a8c0bd49562a064"
             },
             "require": {
                 "async-aws/async-aws-bundle": "^1.12",
                 "async-aws/sqs": "^2.0",
                 "coverage-robot/event": "*",
                 "coverage-robot/telemetry": "*",
-                "php": "~8.6.0",
+                "php": "~8.5.0 || ~8.6.0",
                 "symfony/dependency-injection": "^7.0",
                 "symfony/http-kernel": "^7.0",
                 "symfony/validator": "^7.0"
@@ -1028,12 +1028,12 @@
             "dist": {
                 "type": "path",
                 "url": "../../packages/telemetry",
-                "reference": "1b90699d58173e3825fc7b9d0a17fce81a0a7bd8"
+                "reference": "caf472d2a80f2e7359760c083990f5d433e6680d"
             },
             "require": {
                 "coverage-robot/contracts": "*",
                 "monolog/monolog": "^3.5",
-                "php": "~8.6.0",
+                "php": "~8.5.0 || ~8.6.0",
                 "psr/log": "^3.0",
                 "symfony/clock": "^7.0",
                 "symfony/config": "^7.0",
@@ -11842,7 +11842,7 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "~8.6.0",
+        "php": "~8.5.0 || ~8.6.0",
         "ext-ctype": "*",
         "ext-iconv": "*"
     },

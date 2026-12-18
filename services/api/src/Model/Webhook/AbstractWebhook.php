@@ -23,7 +23,7 @@ abstract class AbstractWebhook implements WebhookInterface
     public function getMessageGroup(): string
     {
         return hash(
-            "sha256",
+            'sha256',
             implode(
                 '',
                 [
