@@ -20,7 +20,34 @@
         "lint:security": "psalm --taint-analysis"
     },
     "repositories": [
-        {"type": "composer", "url": "https://coverage-robot.repo.repman.io"}
+        {
+            "type": "path",
+            "url": "../packages/clients"
+        },
+        {
+            "type": "path",
+            "url": "../packages/configuration"
+        },
+        {
+            "type": "path",
+            "url": "../packages/contracts"
+        },
+        {
+            "type": "path",
+            "url": "../packages/event"
+        },
+        {
+            "type": "path",
+            "url": "../packages/local"
+        },
+        {
+            "type": "path",
+            "url": "../packages/message"
+        },
+        {
+            "type": "path",
+            "url": "../packages/telemetry"
+        }
     ],
     "require-dev": {
         "rector/rector": "^2.0",

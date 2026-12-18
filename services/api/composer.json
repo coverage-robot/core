@@ -13,12 +13,12 @@
         "async-aws/s3": "^3.2",
         "bref/bref": "^3",
         "bref/symfony-bridge": "^2",
-        "coverage-robot/clients": "^1.6",
-        "coverage-robot/configuration": "^1.6",
-        "coverage-robot/contracts": "^1.6",
-        "coverage-robot/event": "^1.6",
-        "coverage-robot/message": "^1.6",
-        "coverage-robot/telemetry": "^1.6",
+        "coverage-robot/clients": "*",
+        "coverage-robot/configuration": "*",
+        "coverage-robot/contracts": "*",
+        "coverage-robot/event": "*",
+        "coverage-robot/message": "*",
+        "coverage-robot/telemetry": "*",
         "cybercog/php-svg-font": "^1.0",
         "phpdocumentor/reflection-docblock": "^5.3",
         "phpro/api-problem-bundle": "^1.11",
@@ -93,12 +93,36 @@
     },
     "repositories": [
         {
-            "type": "composer",
-            "url": "https://coverage-robot.repo.repman.io"
+            "type": "path",
+            "url": "../../packages/clients"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/configuration"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/contracts"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/event"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/local"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/message"
+        },
+        {
+            "type": "path",
+            "url": "../../packages/telemetry"
         }
     ],
     "require-dev": {
-        "coverage-robot/local": "^1.5",
+        "coverage-robot/local": "*",
         "phpunit/phpunit": "^12.0",
         "psalm/plugin-symfony": "^5.2.7",
         "rector/rector": "^2.0",

@@ -7,7 +7,7 @@
     "require": {
         "php": "~8.5.0",
         "psr/log": "^3.0",
-        "coverage-robot/contracts": "^1.6",
+        "coverage-robot/contracts": "*",
         "symfony/serializer": "^7.0",
         "symfony/http-kernel": "^7.0",
         "symfony/dependency-injection": "^7.0",
@@ -46,8 +46,32 @@
     },
     "repositories": [
         {
-            "type": "composer",
-            "url": "https://coverage-robot.repo.repman.io"
+            "type": "path",
+            "url": "../packages/clients"
+        },
+        {
+            "type": "path",
+            "url": "../packages/configuration"
+        },
+        {
+            "type": "path",
+            "url": "../packages/contracts"
+        },
+        {
+            "type": "path",
+            "url": "../packages/event"
+        },
+        {
+            "type": "path",
+            "url": "../packages/local"
+        },
+        {
+            "type": "path",
+            "url": "../packages/message"
+        },
+        {
+            "type": "path",
+            "url": "../packages/telemetry"
         }
     ]
 }
