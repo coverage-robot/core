@@ -12,6 +12,9 @@ use Packages\Contracts\Provider\Provider;
 use RuntimeException;
 use Symfony\Component\DependencyInjection\Attribute\AutowireIterator;
 
+/**
+ * @see \Packages\Configuration\Tests\Service\SettingServiceTest
+ */
 final readonly class SettingService implements SettingServiceInterface
 {
     public function __construct(

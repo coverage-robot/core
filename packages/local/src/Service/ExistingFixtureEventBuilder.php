@@ -16,7 +16,9 @@ use Symfony\Component\Console\Question\ChoiceQuestion;
 use Symfony\Component\Serializer\Exception\ExceptionInterface;
 use Symfony\Component\Serializer\Normalizer\DenormalizerInterface;
 use Symfony\Component\Serializer\SerializerInterface;
-
+/**
+ * @see \Packages\Local\Tests\Service\ExistingFixtureEventBuilderTest
+ */
 final readonly class ExistingFixtureEventBuilder implements EventBuilderInterface
 {
     public function __construct(

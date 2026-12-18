@@ -11,7 +11,7 @@ final class HealthControllerTest extends WebTestCase
 {
     public function testHealth(): void
     {
-        $client = static::createClient();
+        $client = self::createClient();
         $client->request(Request::METHOD_GET, '/health');
 
         $this->assertResponseIsSuccessful();

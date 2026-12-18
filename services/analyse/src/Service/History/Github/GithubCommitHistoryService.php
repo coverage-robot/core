@@ -92,13 +92,10 @@ final readonly class GithubCommitHistoryService implements CommitHistoryServiceI
              * 2. HTTP Client Exceptions (PSR interface) - these are exceptions that are thrown by the HTTP
              *    client when it fails to make a request to the GitHub API - for example, a timeout.
              */
-            throw new CommitHistoryException(
-                sprintf(
-                    'Failed to retrieve commit history for %s',
-                    (string)$waypoint
-                ),
-                previous: $exception
-            );
+            throw new CommitHistoryException(sprintf(
+                'Failed to retrieve commit history for %s',
+                (string)$waypoint
+            ), $exception->getCode(), previous: $exception);
         }
 
         $this->githubHistoryLogger->info(

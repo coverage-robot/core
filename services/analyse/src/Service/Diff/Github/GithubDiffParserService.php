@@ -74,13 +74,10 @@ final readonly class GithubDiffParserService implements DiffParserServiceInterfa
              * 2. HTTP Client Exceptions (PSR interface) - these are exceptions that are thrown by the HTTP
              *    client when it fails to make a request to the GitHub API - for example, a timeout.
              */
-            throw new CommitDiffException(
-                sprintf(
-                    'Failed to retrieve diff for %s',
-                    (string)$waypoint
-                ),
-                previous: $exception
-            );
+            throw new CommitDiffException(sprintf(
+                'Failed to retrieve diff for %s',
+                (string)$waypoint
+            ), $exception->getCode(), previous: $exception);
         }
 
         $files = $this->parser->parse($diff);

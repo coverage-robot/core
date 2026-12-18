@@ -19,6 +19,9 @@ use Packages\Contracts\Environment\EnvironmentServiceInterface;
 use Packages\Contracts\Provider\Provider;
 use Psr\Log\LoggerInterface;
 
+/**
+ * @see \Packages\Configuration\Tests\Client\DynamoDbClientTest
+ */
 final readonly class DynamoDbClient implements DynamoDbClientInterface
 {
     /**

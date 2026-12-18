@@ -8,6 +8,9 @@ use Packages\Contracts\Event\EventInterface;
 use Packages\Event\Exception\InvalidEventException;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
 
+/**
+ * @see \Packages\Event\Tests\Service\EventValidationServiceTest
+ */
 final readonly class EventValidationService
 {
     public function __construct(

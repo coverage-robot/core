@@ -12,6 +12,8 @@ use Packages\Contracts\Provider\Provider;
 /**
  * A wrapper around the default, and individual tag behaviour settings, which helps
  * to simplify querying behaviours for a specific tag.
+ *
+ * @see \Packages\Configuration\Tests\Service\TagBehaviourServiceTest
  */
 final readonly class TagBehaviourService
 {

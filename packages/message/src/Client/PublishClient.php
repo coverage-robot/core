@@ -23,6 +23,9 @@ use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Serializer\Exception\ExceptionInterface;
 use Symfony\Component\Serializer\SerializerInterface;
 
+/**
+ * @see \Packages\Message\Tests\Client\PublishClientTest
+ */
 final readonly class PublishClient implements SqsClientInterface
 {
     /**

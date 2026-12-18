@@ -25,6 +25,9 @@ use Psr\Log\LoggerInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Serializer\SerializerInterface;
 
+/**
+ * @see \Packages\Event\Tests\Handler\EventHandlerTest
+ */
 final class EventHandler extends SqsHandler
 {
     public function __construct(

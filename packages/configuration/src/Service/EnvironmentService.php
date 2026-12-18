@@ -12,11 +12,14 @@ use Packages\Contracts\Environment\Service;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\HttpKernel\KernelInterface;
 
+/**
+ * @see \Packages\Configuration\Tests\Service\EnvironmentServiceTest
+ */
 final readonly class EnvironmentService implements EnvironmentServiceInterface
 {
     public function __construct(
         private KernelInterface $kernel,
-        #[Autowire(value: '%configuration.service%')]
+        #[Autowire(param: 'configuration.service')]
         private Service $service,
     ) {
     }

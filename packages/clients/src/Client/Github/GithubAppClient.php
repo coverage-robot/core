@@ -22,6 +22,8 @@ use Symfony\Component\HttpClient\HttpOptions;
 
 /**
  * @api
+ *
+ * @see \Packages\Clients\Tests\Client\Github\GithubAppClientTest
  */
 class GithubAppClient extends Client
 {

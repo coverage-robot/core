@@ -62,13 +62,10 @@ final readonly class GcsPersistService implements PersistServiceInterface
                 )
             );
         } catch (GoogleException $googleException) {
-            throw new PersistException(
-                sprintf(
-                    'Unable to upload coverage file for %s to GCS bucket.',
-                    $upload
-                ),
-                previous: $googleException
-            );
+            throw new PersistException(sprintf(
+                'Unable to upload coverage file for %s to GCS bucket.',
+                $upload
+            ), $googleException->getCode(), previous: $googleException);
         }
 
         if (!$isCoverageLoaded) {
@@ -292,13 +289,10 @@ final readonly class GcsPersistService implements PersistServiceInterface
                 }
             }
         } catch (JsonException $jsonException) {
-            throw new PersistException(
-                sprintf(
-                    'Unable to encode JSON for %s when writing to GCS stream.',
-                    $upload
-                ),
-                previous: $jsonException
-            );
+            throw new PersistException(sprintf(
+                'Unable to encode JSON for %s when writing to GCS stream.',
+                $upload
+            ), $jsonException->getCode(), previous: $jsonException);
         }
 
         return $buffer;
