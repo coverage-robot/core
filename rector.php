@@ -1,17 +1,15 @@
 <?php
 
 use Rector\Config\RectorConfig;
-use Rector\Php83\Rector\ClassMethod\AddOverrideAttributeToOverriddenMethodsRector;
 
 return RectorConfig::configure()
     ->withPreparedSets(
         deadCode: true,
         codingStyle: true,
+        codeQuality: true,
         typeDeclarations: true,
         typeDeclarationDocblocks: true,
         privatization: true,
-        instanceOf: true,
-        earlyReturn: true,
         carbon: false, // No services use Carbon
         rectorPreset: true,
         phpunitCodeQuality: true,
@@ -35,10 +33,4 @@ return RectorConfig::configure()
     )
     ->withPhpSets()
     ->withAttributesSets()
-    ->withTreatClassesAsFinal()
-    /**
-     * Make sure all overridden methods have the `#[Override]` attribute.
-     */
-    ->withConfiguredRule(AddOverrideAttributeToOverriddenMethodsRector::class, [
-        'allow_override_empty_method' => true
-    ]);
+    ->withTreatClassesAsFinal();
