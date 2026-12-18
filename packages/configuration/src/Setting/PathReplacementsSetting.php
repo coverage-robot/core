@@ -112,7 +112,7 @@ final readonly class PathReplacementsSetting implements SettingInterface
             /** @var PathReplacement $pathReplacement */
             $pathReplacement = match (true) {
                 $item instanceof AttributeValue => new PathReplacement(
-                    $item->getM()['before']?->getS() ?? '',
+                    $item->getM()['before']->getS() ?? '',
                     $item->getM()['after']->getS()
                 ),
                 is_array($item) => $this->serializer->denormalize(

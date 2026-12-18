@@ -34,7 +34,7 @@ final readonly class ReadyToFinaliseBackoffStrategy implements BackoffStrategyIn
                 int $attempt,
                 int $maxAttempts,
                 ?bool $result
-            ): bool => ($attempt <= $maxAttempts) && $result == true,
+            ): bool => ($attempt <= $maxAttempts) && $result === true,
         );
     }
 

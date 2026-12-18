@@ -116,7 +116,7 @@ final readonly class CloverParseStrategy implements ParseStrategyInterface
         );
 
         while ($reader->read()) {
-            if ($reader->nodeType == XMLReader::END_ELEMENT) {
+            if ($reader->nodeType === XMLReader::END_ELEMENT) {
                 // We don't want to parse the node if it's a closing tag, as the XML
                 // reader will let the parser use the element with all the properties
                 // from the opening tags, and that will cause duplicate files to be tracked.

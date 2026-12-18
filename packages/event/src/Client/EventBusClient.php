@@ -128,7 +128,7 @@ final readonly class EventBusClient implements EventBusClientInterface
 
         $events->resolve();
 
-        return $events->getFailedEntryCount() == 0;
+        return $events->getFailedEntryCount() === 0;
     }
 
     /**

@@ -55,7 +55,7 @@ jobs:
         strategy:
             fail-fast: false
             matrix:
-                php-version: ["8.5"]
+                php-version: ["8.5", "8.6"]
 
         steps:
             - uses: actions/checkout@v6
@@ -85,7 +85,10 @@ jobs:
                   fail_on_empty: false
 
             - name: Install Composer dependencies
-              run: composer install --prefer-dist --no-progress
+              # `--ignore-platform-reqs` until `phpro/api-problem-bundle` lists explicit PHP 8.6 support.
+              #
+              # See: https://github.com/phpro/api-problem-bundle/pull/32
+              run: composer install --prefer-dist --no-progress --ignore-platform-reqs
 
               # For Psalm's symfony plugin, which requires the test containers
             - name: Warm testing environment cache
@@ -118,7 +121,7 @@ jobs:
         strategy:
             fail-fast: false
             matrix:
-                php-version: ["8.5"]
+                php-version: ["8.5", "8.6"]
 
         steps:
             - name: Make services folder structure
@@ -181,7 +184,7 @@ jobs:
         strategy:
             fail-fast: false
             matrix:
-                php-version: ["8.5"]
+                php-version: ["8.5", "8.6"]
 
         steps:
             - name: Make services folder structure
@@ -312,7 +315,10 @@ jobs:
               # Install Composer dependencies, with symlinks mirrored (e.g. dependencies from the packages folder
               # are copied directly into the vendor folder, rather than symlinked - as Terraform doesn't like that during archiving)
             - name: Install Composer dependencies
-              run: composer install --prefer-dist --optimize-autoloader --classmap-authoritative --no-dev --no-scripts
+              # `--ignore-platform-reqs` until `phpro/api-problem-bundle` lists explicit PHP 8.6 support.
+              #
+              # See: https://github.com/phpro/api-problem-bundle/pull/32
+              run: composer install --prefer-dist --optimize-autoloader --classmap-authoritative --no-dev --no-scripts --ignore-platform-reqs
 
             - name: Clear platform cache
               run: php bin/console cache:clear --no-debug --no-warmup --env=${{ env.workspace }}

@@ -61,7 +61,8 @@ final readonly class PublishableMessageCollection implements PublishableMessageI
     #[Override]
     public function getMessageGroup(): string
     {
-        return md5(
+        return hash(
+            'sha256',
             implode('', [
                 $this->event->getProvider()->value,
                 $this->event->getOwner(),

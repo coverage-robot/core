@@ -123,7 +123,7 @@ abstract class AbstractUnnestedLineMetadataQuery implements QueryInterface
 
         if (
             $parameterBag?->get(QueryParameter::UPLOADS) === null ||
-            $parameterBag?->get(QueryParameter::UPLOADS) === []
+            $parameterBag->get(QueryParameter::UPLOADS) === []
         ) {
             return <<<SQL
             {$this->getCarryforwardTagsScope($parameterBag, self::UPLOAD_TABLE_ALIAS)}
@@ -133,8 +133,8 @@ abstract class AbstractUnnestedLineMetadataQuery implements QueryInterface
         }
 
         if (
-            $parameterBag?->get(QueryParameter::CARRYFORWARD_TAGS) === null ||
-            $parameterBag?->get(QueryParameter::CARRYFORWARD_TAGS) === []
+            $parameterBag->get(QueryParameter::CARRYFORWARD_TAGS) === null ||
+            $parameterBag->get(QueryParameter::CARRYFORWARD_TAGS) === []
         ) {
             return <<<SQL
             1=1

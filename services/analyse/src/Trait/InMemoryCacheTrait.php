@@ -36,6 +36,9 @@ trait InMemoryCacheTrait
             $this->cache[$methodName] = new WeakMap();
         }
 
+        /**
+         * @psalm-suppress MixedArgument
+         */
         $this->cache[$methodName]->offsetSet($object, $value);
     }
 

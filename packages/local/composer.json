@@ -5,7 +5,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
-        "php": "~8.5.0",
+        "php": "~8.5.0 || ~8.6.0",
         "psr/log": "^3.0",
         "symfony/serializer": "^7.0",
         "symfony/http-kernel": "^7.0",
@@ -20,7 +20,7 @@
         "phpunit/phpunit": "^13.0",
         "bref/bref": "^3",
         "rector/rector": "^2.0",
-        "vimeo/psalm": "^6.13 || 6.x-dev",
+        "vimeo/psalm": "^7.44",
         "squizlabs/php_codesniffer": "^4.0"
     },
     "autoload": {

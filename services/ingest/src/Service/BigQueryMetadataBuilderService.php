@@ -127,8 +127,6 @@ final readonly class BigQueryMetadataBuilderService
 
     /**
      * @throws JsonException
-     *
-     * @param array-key|null|int|float|string|bool|object|array $value
      */
     private function stringifyDataType(mixed $value): string
     {

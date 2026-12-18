@@ -75,7 +75,7 @@ final readonly class LineGroupingService
         $annotations = [];
 
         foreach ($lineCoverage as $line) {
-            if (!in_array(LineType::BRANCH, $line->getTypes())) {
+            if (!in_array(LineType::BRANCH, $line->getTypes(), true)) {
                 continue;
             }
 
@@ -195,7 +195,7 @@ final readonly class LineGroupingService
      */
     private function shouldStartMissingCoverageBlock(LineCoverageQueryResult $currentLine): bool
     {
-        $isBranch = in_array(LineType::BRANCH, $currentLine->getTypes());
+        $isBranch = in_array(LineType::BRANCH, $currentLine->getTypes(), true);
         $isLineCovered = $currentLine->getState() === LineState::COVERED;
 
         return !$isBranch && !$isLineCovered;
@@ -220,7 +220,7 @@ final readonly class LineGroupingService
         $missingEndDiffIndex = array_search($missingEndLine->getLineNumber(), $fileDiff, true);
         $currentLineDiffIndex = array_search($currentLine->getLineNumber(), $fileDiff, true);
 
-        $isNewMethod = in_array(LineType::METHOD, $currentLine->getTypes());
+        $isNewMethod = in_array(LineType::METHOD, $currentLine->getTypes(), true);
         $isLineCovered = $currentLine->getState() === LineState::COVERED;
 
         // Compare the indexes of the lines in the diff, to the line numbers themselves.
@@ -248,7 +248,7 @@ final readonly class LineGroupingService
         return new PublishableMissingCoverageLineCommentMessage(
             $event,
             $startLine->getFileName(),
-            in_array(LineType::METHOD, $startLine->getTypes()),
+            in_array(LineType::METHOD, $startLine->getTypes(), true),
             $startLine->getLineNumber(),
             $endLine->getLineNumber(),
             $validUntil

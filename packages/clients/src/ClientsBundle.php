@@ -27,6 +27,7 @@ final class ClientsBundle extends AbstractBundle
         /**
          * @psalm-suppress UndefinedMethod
          * @psalm-suppress MixedMethodCall
+         * @psalm-suppress InvalidTemplateParam
          */
         $definition->rootNode()->end();
     }

@@ -158,7 +158,7 @@ final class QueryBuilderServiceTest extends KernelTestCase
                 QueryParameter::PROVIDER->value => 'some-value-3',
                 QueryParameter::LIMIT->value => 'some-value-4'
             ],
-            'c8ad0013c06e2553ae33233c1e5a2179'
+            '5d2d1fbb64df65bb95451f82b87d59f8ce9d29ade49fef92877699da311a1dd1'
         ];
 
         yield [
@@ -169,7 +169,7 @@ final class QueryBuilderServiceTest extends KernelTestCase
                 QueryParameter::PROVIDER->value => 'some-value-3',
                 QueryParameter::REPOSITORY->value => 'some-value-2'
             ],
-            'c8ad0013c06e2553ae33233c1e5a2179'
+            '5d2d1fbb64df65bb95451f82b87d59f8ce9d29ade49fef92877699da311a1dd1'
         ];
 
         yield [
@@ -180,7 +180,7 @@ final class QueryBuilderServiceTest extends KernelTestCase
                 QueryParameter::PROVIDER->value => 'some-value-3',
                 QueryParameter::COMMIT->value => ['commit-1', 'commit-2', 'commit-3']
             ],
-            'bfaa256befa76c5cffa4e6f6273fa4df'
+            '1c5ff3dc804307df3418abdbd26c97e52b823a419b8130492ccff8aa48548c74'
         ];
 
         yield [
@@ -191,7 +191,7 @@ final class QueryBuilderServiceTest extends KernelTestCase
                 QueryParameter::PROVIDER->value => 'some-value-3',
                 QueryParameter::COMMIT->value => ['commit-1', 'commit-3', 'commit-2']
             ],
-            'bfaa256befa76c5cffa4e6f6273fa4df'
+            '1c5ff3dc804307df3418abdbd26c97e52b823a419b8130492ccff8aa48548c74'
         ];
 
         yield [
@@ -202,7 +202,7 @@ final class QueryBuilderServiceTest extends KernelTestCase
                 QueryParameter::PROVIDER->value => 'some-value-3',
                 QueryParameter::COMMIT->value => ['commit-1', 'commit-3', 'commit-2']
             ],
-            'be703085c2b224acf1fecc205c134239'
+            '6e1c13256cd725610d0f71a61159174bdc6ec7177e454d324dcf5e7b3a12b2c7'
         ];
 
         yield [
@@ -216,7 +216,7 @@ final class QueryBuilderServiceTest extends KernelTestCase
                     new Tag('tag-3', 'commit-3', [12]),
                 ]
             ],
-            '107509417c5920a4e7f1636581f039b9'
+            'e86dd8231c5d5fc9628404bbf80ab76bf98cf6ba22e4bee38807b67f68622bad'
         ];
 
         yield [
@@ -230,7 +230,7 @@ final class QueryBuilderServiceTest extends KernelTestCase
                     new Tag('tag-2', 'commit-1', [12]),
                 ]
             ],
-            '107509417c5920a4e7f1636581f039b9'
+            'e86dd8231c5d5fc9628404bbf80ab76bf98cf6ba22e4bee38807b67f68622bad'
         ];
 
         yield [
@@ -243,7 +243,7 @@ final class QueryBuilderServiceTest extends KernelTestCase
                     'file-2' => [4, 5, 6]
                 ]
             ],
-            'dab8bb5fa43a6477071e0106decec937'
+            '36f18c061aa0be92c219740a84b034707e12551490ad1a7199a81bee0b3b26a6'
         ];
 
         yield [
@@ -256,7 +256,7 @@ final class QueryBuilderServiceTest extends KernelTestCase
                     'file-2' => [4, 6, 5]
                 ]
             ],
-            'dab8bb5fa43a6477071e0106decec937'
+            '36f18c061aa0be92c219740a84b034707e12551490ad1a7199a81bee0b3b26a6'
         ];
 
         yield [
@@ -269,7 +269,7 @@ final class QueryBuilderServiceTest extends KernelTestCase
                     'file-1' => [2, 1, 3],
                 ]
             ],
-            'dab8bb5fa43a6477071e0106decec937'
+            '36f18c061aa0be92c219740a84b034707e12551490ad1a7199a81bee0b3b26a6'
         ];
     }
 }
