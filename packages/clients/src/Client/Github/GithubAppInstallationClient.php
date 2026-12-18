@@ -18,6 +18,7 @@ use Packages\Telemetry\Service\MetricServiceInterface;
 use Psr\Http\Message\ResponseInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use UnexpectedValueException;
+
 /**
  * @see \Packages\Clients\Tests\Client\Github\GithubAppInstallationClientTest
  */

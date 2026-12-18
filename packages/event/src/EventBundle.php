@@ -17,18 +17,18 @@ final class EventBundle extends AbstractBundle
     #[Override]
     public function loadExtension(
         array $config,
-        ContainerConfigurator $container,
-        ContainerBuilder $builder
+        ContainerConfigurator $configurator,
+        ContainerBuilder $container
     ): void {
-        $container->import(__DIR__ . '/../config/services.yaml');
+        $configurator->import(__DIR__ . '/../config/services.yaml');
 
         // Register any event processors which implement the interface so that the service
         // can auto discover all of the available processors
-        $builder->registerForAutoconfiguration(EventProcessorInterface::class)
+        $container->registerForAutoconfiguration(EventProcessorInterface::class)
             ->addTag('event.processor');
 
-        $this->populateContainerWithConfiguration($container, $config);
-        $this->populateTemplatedContainerParameters($container);
+        $this->populateContainerWithConfiguration($configurator, $config);
+        $this->populateTemplatedContainerParameters($configurator);
     }
 
     #[Override]
@@ -53,13 +53,13 @@ final class EventBundle extends AbstractBundle
     }
 
     #[Override]
-    public function prependExtension(ContainerConfigurator $container, ContainerBuilder $builder): void
+    public function prependExtension(ContainerConfigurator $configurator, ContainerBuilder $container): void
     {
         // Register configuration for the Event Bus client
-        $container->import('../config/packages/async_aws.yaml');
+        $configurator->import('../config/packages/async_aws.yaml');
 
         // Register the configuration for the Event Processors logger
-        $container->import('../config/packages/monolog.yaml');
+        $configurator->import('../config/packages/monolog.yaml');
     }
 
     /**
@@ -67,9 +67,9 @@ final class EventBundle extends AbstractBundle
      *
      * @param array<array-key, mixed> $config
      */
-    private function populateContainerWithConfiguration(ContainerConfigurator $container, array $config): void
+    private function populateContainerWithConfiguration(ContainerConfigurator $configurator, array $config): void
     {
-        $container->parameters()
+        $configurator->parameters()
             ->set('event_bus.name', $config['event_bus']['name'] ?? EventBusClient::EVENT_BUS_NAME)
             ->set(
                 'event_bus.scheduler_role',
@@ -83,9 +83,9 @@ final class EventBundle extends AbstractBundle
      * Load the container with any templated parameters which usually come from values set in the
      * configuration, strung together using interpolation.
      */
-    private function populateTemplatedContainerParameters(ContainerConfigurator $container): void
+    private function populateTemplatedContainerParameters(ContainerConfigurator $configurator): void
     {
-        $container->parameters()
+        $configurator->parameters()
             ->set('event_bus.event_bus_arn', EventBusClient::EVENT_BUS_ARN)
             ->set('event_bus.scheduler_role_arn', EventBusClient::EVENT_SCHEDULER_ROLE_ARN);
     }

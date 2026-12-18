@@ -16,12 +16,12 @@ final class ConfigurationBundle extends AbstractBundle
     #[Override]
     public function loadExtension(
         array $config,
-        ContainerConfigurator $container,
-        ContainerBuilder $builder
+        ContainerConfigurator $configurator,
+        ContainerBuilder $container
     ): void {
-        $container->import(__DIR__ . '/../config/services.yaml');
+        $configurator->import(__DIR__ . '/../config/services.yaml');
 
-        $this->populateContainerWithConfiguration($container, $config);
+        $this->populateContainerWithConfiguration($configurator, $config);
     }
 
 
@@ -46,8 +46,8 @@ final class ConfigurationBundle extends AbstractBundle
      *
      * @param array<array-key, mixed> $config
      */
-    private function populateContainerWithConfiguration(ContainerConfigurator $container, array $config): void
+    private function populateContainerWithConfiguration(ContainerConfigurator $configurator, array $config): void
     {
-        $container->parameters()->set('configuration.service', $config['service']);
+        $configurator->parameters()->set('configuration.service', $config['service']);
     }
 }
