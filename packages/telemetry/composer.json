@@ -21,7 +21,7 @@
         "symfony/property-access": "^7.1",
         "bref/bref": "^3",
         "rector/rector": "^2.0",
-        "vimeo/psalm": "^6.13 || 6.x-dev",
+        "vimeo/psalm": "^7.44",
         "squizlabs/php_codesniffer": "^4.0"
     },
     "autoload": {
