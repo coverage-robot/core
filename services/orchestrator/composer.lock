@@ -471,16 +471,16 @@
         },
         {
             "name": "bref/bref",
-            "version": "3.0.14",
+            "version": "3.0.18",
             "source": {
                 "type": "git",
                 "url": "https://github.com/brefphp/bref.git",
-                "reference": "3b1dbda5680930187bd44b7c863429e570b35692"
+                "reference": "6b19b19215a0e66e8ca27e872f14545020fb9017"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/brefphp/bref/zipball/3b1dbda5680930187bd44b7c863429e570b35692",
-                "reference": "3b1dbda5680930187bd44b7c863429e570b35692",
+                "url": "https://api.github.com/repos/brefphp/bref/zipball/6b19b19215a0e66e8ca27e872f14545020fb9017",
+                "reference": "6b19b19215a0e66e8ca27e872f14545020fb9017",
                 "shasum": ""
             },
             "require": {
@@ -492,7 +492,7 @@
                 "psr/container": "^1.0|^2.0",
                 "psr/http-message": "^1.0|^2.0",
                 "psr/http-server-handler": "^1.0",
-                "riverline/multipart-parser": "^2.1.2",
+                "riverline/multipart-parser": "^2.3",
                 "symfony/process": "^5.4|^6.4|^7.0|^8.0"
             },
             "require-dev": {
@@ -532,7 +532,7 @@
             ],
             "support": {
                 "issues": "https://github.com/brefphp/bref/issues",
-                "source": "https://github.com/brefphp/bref/tree/3.0.14"
+                "source": "https://github.com/brefphp/bref/tree/3.0.18"
             },
             "funding": [
                 {
@@ -544,7 +544,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-21T14:07:00+00:00"
+            "time": "2026-12-17T14:46:26+00:00",
+            "published-time": "2026-12-17T14:49:30+00:00"
         },
         {
             "name": "bref/monolog-bridge",
@@ -740,7 +741,7 @@
         },
         {
             "name": "coverage-robot/clients",
-            "version": "dev-chore/php-8.6",
+            "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../../packages/clients",
@@ -801,7 +802,7 @@
         },
         {
             "name": "coverage-robot/configuration",
-            "version": "dev-chore/php-8.6",
+            "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../../packages/configuration",
@@ -862,7 +863,7 @@
         },
         {
             "name": "coverage-robot/contracts",
-            "version": "dev-chore/php-8.6",
+            "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../../packages/contracts",
@@ -904,7 +905,7 @@
         },
         {
             "name": "coverage-robot/event",
-            "version": "dev-chore/php-8.6",
+            "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../../packages/event",
@@ -966,7 +967,7 @@
         },
         {
             "name": "coverage-robot/message",
-            "version": "dev-chore/php-8.6",
+            "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../../packages/message",
@@ -1024,7 +1025,7 @@
         },
         {
             "name": "coverage-robot/telemetry",
-            "version": "dev-chore/php-8.6",
+            "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../../packages/telemetry",
@@ -1139,7 +1140,8 @@
                 "issues": "https://github.com/crwlrsoft/query-string/issues",
                 "source": "https://github.com/crwlrsoft/query-string"
             },
-            "time": "2023-04-12T21:31:58+00:00"
+            "time": "2023-04-12T21:31:58+00:00",
+            "published-time": "2023-04-12T21:34:54+00:00"
         },
         {
             "name": "doctrine/deprecations",
@@ -1366,7 +1368,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-05T12:05:19+00:00"
+            "time": "2026-10-05T12:05:19+00:00",
+            "published-time": "2026-10-05T12:05:43+00:00"
         },
         {
             "name": "jean85/pretty-package-versions",
@@ -1768,7 +1771,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-09-09T07:06:30+00:00"
+            "time": "2024-09-09T07:06:30+00:00",
+            "published-time": "2024-09-09T07:07:05+00:00"
         },
         {
             "name": "php-http/cache-plugin",
@@ -2575,7 +2579,8 @@
                 "issues": "https://github.com/php-fig/container/issues",
                 "source": "https://github.com/php-fig/container/tree/2.0.2"
             },
-            "time": "2021-11-05T16:47:00+00:00"
+            "time": "2021-11-05T16:47:00+00:00",
+            "published-time": "2021-11-05T16:53:27+00:00"
         },
         {
             "name": "psr/event-dispatcher",
@@ -2732,7 +2737,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-factory"
             },
-            "time": "2024-04-15T12:06:14+00:00"
+            "time": "2024-04-15T12:06:14+00:00",
+            "published-time": "2024-05-10T07:32:19+00:00"
         },
         {
             "name": "psr/http-message",
@@ -2785,7 +2791,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-message/tree/2.0"
             },
-            "time": "2023-04-04T09:54:51+00:00"
+            "time": "2023-04-04T09:54:51+00:00",
+            "published-time": "2023-04-04T09:55:35+00:00"
         },
         {
             "name": "psr/http-server-handler",
@@ -2841,7 +2848,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-server-handler/tree/1.0.2"
             },
-            "time": "2023-04-10T20:06:20+00:00"
+            "time": "2023-04-10T20:06:20+00:00",
+            "published-time": "2023-04-10T20:07:30+00:00"
         },
         {
             "name": "psr/log",
@@ -2895,16 +2903,16 @@
         },
         {
             "name": "riverline/multipart-parser",
-            "version": "2.2.2",
+            "version": "2.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Riverline/multipart-parser.git",
-                "reference": "fadbb1c1f8e66f96eaa36ab8ed13cbc451c6ded7"
+                "reference": "d8f75cf068697884a1781cf8b60e68136e16cce5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Riverline/multipart-parser/zipball/fadbb1c1f8e66f96eaa36ab8ed13cbc451c6ded7",
-                "reference": "fadbb1c1f8e66f96eaa36ab8ed13cbc451c6ded7",
+                "url": "https://api.github.com/repos/Riverline/multipart-parser/zipball/d8f75cf068697884a1781cf8b60e68136e16cce5",
+                "reference": "d8f75cf068697884a1781cf8b60e68136e16cce5",
                 "shasum": ""
             },
             "require": {
@@ -2945,9 +2953,10 @@
             ],
             "support": {
                 "issues": "https://github.com/Riverline/multipart-parser/issues",
-                "source": "https://github.com/Riverline/multipart-parser/tree/2.2.2"
+                "source": "https://github.com/Riverline/multipart-parser/tree/2.4.0"
             },
-            "time": "2026-01-15T11:08:16+00:00"
+            "time": "2026-12-18T09:53:17+00:00",
+            "published-time": "2026-12-18T09:53:43+00:00"
         },
         {
             "name": "sentry/sentry",
@@ -5719,7 +5728,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T16:55:30+00:00"
+            "time": "2026-12-15T16:55:30+00:00",
+            "published-time": "2026-12-16T08:34:57+00:00"
         },
         {
             "name": "symfony/property-access",
@@ -8117,7 +8127,7 @@
         },
         {
             "name": "coverage-robot/local",
-            "version": "dev-chore/php-8.6",
+            "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../../packages/local",
@@ -11522,5 +11532,5 @@
         "ext-iconv": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.11.0"
 }
