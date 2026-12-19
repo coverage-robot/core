@@ -160,6 +160,10 @@ services:
                 ]
             $allowedProperties: []
 
-    app.coverage_template_environment:
+    app.coverage_template_sandbox:
+        class: Twig\Sandbox\SandboxInterface
+        factory: ['@App\Service\Templating\CoverageTemplateSandboxFactory', 'create']
+
+    app.coverage_template_sandbox_environment:
         class: Twig\Environment
-        factory: ['@App\Service\Templating\CoverageTemplateEnvironmentFactory', 'create']
+        factory: ['@App\Service\Templating\CoverageTemplateSandboxFactory', 'createEnvironment']

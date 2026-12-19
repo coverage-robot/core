@@ -11,16 +11,16 @@ use Packages\Message\PublishableMessage\PublishableCheckRunMessageInterface;
 use Packages\Message\PublishableMessage\PublishableLineCommentInterface;
 use Packages\Message\PublishableMessage\PublishablePullRequestMessage;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
-use Twig\Environment;
 use Twig\Error\LoaderError;
 use Twig\Error\RuntimeError;
 use Twig\Error\SyntaxError;
+use Twig\Sandbox\SandboxInterface;
 
 final readonly class TemplateRenderingService
 {
     public function __construct(
-        #[Autowire(service: 'app.coverage_template_environment')]
-        private Environment $environment
+        #[Autowire(service: 'app.coverage_template_sandbox')]
+        private SandboxInterface $sandbox
     ) {
     }
 
@@ -74,7 +74,7 @@ final readonly class TemplateRenderingService
         PublishableMessageInterface $message,
         string $template
     ): string {
-        return $this->environment->render(
+        return $this->sandbox->render(
             $template,
             [
                 'event' => $message->getEvent(),

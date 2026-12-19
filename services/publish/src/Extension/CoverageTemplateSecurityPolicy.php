@@ -31,6 +31,7 @@ final readonly class CoverageTemplateSecurityPolicy implements SecurityPolicyInt
                 ...$this->getFunctionNames()
             ]
         );
+        $this->policy->setStrict(true);
     }
 
     #[Override]
