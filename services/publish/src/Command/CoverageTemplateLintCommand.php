@@ -16,7 +16,7 @@ use Twig\Environment;
 final class CoverageTemplateLintCommand extends LintCommand
 {
     public function __construct(
-        #[Autowire(service: 'app.coverage_template_environment')]
+        #[Autowire(service: 'app.coverage_template_sandbox_environment')]
         Environment $twig
     ) {
         parent::__construct($twig);
