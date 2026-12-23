@@ -33,7 +33,7 @@
         "symfony/property-access": "7.3.*",
         "symfony/property-info": "7.3.*",
         "symfony/runtime": "7.4.*",
-        "symfony/serializer": "7.3.*",
+        "symfony/serializer": "7.4.*",
         "symfony/twig-bridge": "7.3.*",
         "symfony/twig-bundle": "7.3.*",
         "symfony/uid": "7.3.*",
