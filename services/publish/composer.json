@@ -10,7 +10,7 @@
         "ext-ctype": "*",
         "ext-iconv": "*",
         "bref/bref": "^3",
-        "bref/symfony-bridge": "^2",
+        "bref/symfony-bridge": "^3",
         "coverage-robot/clients": "*",
         "coverage-robot/configuration": "*",
         "coverage-robot/contracts": "*",
